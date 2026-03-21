@@ -1,0 +1,36 @@
+@InterestMatch_Api_HostAddress = http://localhost:5206
+
+### Register
+POST {{InterestMatch_Api_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "password": "secret123",
+  "name": "Alice",
+  "age": 22,
+  "bio": "Into DnD and backend",
+  "avatarUrl": "",
+  "city": "Horsens",
+  "interestIds": [13, 16, 18]
+}
+
+### Login
+POST {{InterestMatch_Api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "password": "secret123"
+}
+
+### Interests tree
+GET {{InterestMatch_Api_HostAddress}}/api/interests/tree
+
+### Suggested profiles
+GET {{InterestMatch_Api_HostAddress}}/api/suggestions/profiles?take=20
+Authorization: Bearer PUT_TOKEN_HERE
+
+### Relevant events
+GET {{InterestMatch_Api_HostAddress}}/api/events/relevant?take=20
+Authorization: Bearer PUT_TOKEN_HERE

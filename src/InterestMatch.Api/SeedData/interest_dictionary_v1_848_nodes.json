@@ -1,0 +1,6786 @@
+[
+  {
+    "slug": "automotive",
+    "label": "Automotive",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "german_cars",
+    "label": "German Cars",
+    "parent_slug": "automotive",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw",
+    "label": "BMW",
+    "parent_slug": "german_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw_m2",
+    "label": "BMW M2",
+    "parent_slug": "bmw",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw_m3",
+    "label": "BMW M3",
+    "parent_slug": "bmw",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw_m4",
+    "label": "BMW M4",
+    "parent_slug": "bmw",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw_m5",
+    "label": "BMW M5",
+    "parent_slug": "bmw",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw_x5_m",
+    "label": "BMW X5 M",
+    "parent_slug": "bmw",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw_i8",
+    "label": "BMW i8",
+    "parent_slug": "bmw",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bmw_z4",
+    "label": "BMW Z4",
+    "parent_slug": "bmw",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audi",
+    "label": "Audi",
+    "parent_slug": "german_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audi_rs3",
+    "label": "Audi RS3",
+    "parent_slug": "audi",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audi_rs4",
+    "label": "Audi RS4",
+    "parent_slug": "audi",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audi_rs6",
+    "label": "Audi RS6",
+    "parent_slug": "audi",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audi_r8",
+    "label": "Audi R8",
+    "parent_slug": "audi",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audi_tt_rs",
+    "label": "Audi TT RS",
+    "parent_slug": "audi",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audi_s5",
+    "label": "Audi S5",
+    "parent_slug": "audi",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mercedes_benz",
+    "label": "Mercedes-Benz",
+    "parent_slug": "german_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "c63_amg",
+    "label": "C63 AMG",
+    "parent_slug": "mercedes_benz",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "e63_amg",
+    "label": "E63 AMG",
+    "parent_slug": "mercedes_benz",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "a45_amg",
+    "label": "A45 AMG",
+    "parent_slug": "mercedes_benz",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "amg_gt",
+    "label": "AMG GT",
+    "parent_slug": "mercedes_benz",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "g63_amg",
+    "label": "G63 AMG",
+    "parent_slug": "mercedes_benz",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cls_63_amg",
+    "label": "CLS 63 AMG",
+    "parent_slug": "mercedes_benz",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "porsche",
+    "label": "Porsche",
+    "parent_slug": "german_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "porsche_911",
+    "label": "Porsche 911",
+    "parent_slug": "porsche",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "porsche_cayman",
+    "label": "Porsche Cayman",
+    "parent_slug": "porsche",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "porsche_boxster",
+    "label": "Porsche Boxster",
+    "parent_slug": "porsche",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "porsche_taycan",
+    "label": "Porsche Taycan",
+    "parent_slug": "porsche",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "porsche_panamera",
+    "label": "Porsche Panamera",
+    "parent_slug": "porsche",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "porsche_macan",
+    "label": "Porsche Macan",
+    "parent_slug": "porsche",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "japanese_cars",
+    "label": "Japanese Cars",
+    "parent_slug": "automotive",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "toyota",
+    "label": "Toyota",
+    "parent_slug": "japanese_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "toyota_supra",
+    "label": "Toyota Supra",
+    "parent_slug": "toyota",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "toyota_gr86",
+    "label": "Toyota GR86",
+    "parent_slug": "toyota",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "toyota_land_cruiser",
+    "label": "Toyota Land Cruiser",
+    "parent_slug": "toyota",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "toyota_corolla_gr",
+    "label": "Toyota Corolla GR",
+    "parent_slug": "toyota",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "toyota_celica",
+    "label": "Toyota Celica",
+    "parent_slug": "toyota",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nissan",
+    "label": "Nissan",
+    "parent_slug": "japanese_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nissan_gt_r",
+    "label": "Nissan GT-R",
+    "parent_slug": "nissan",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nissan_350z",
+    "label": "Nissan 350Z",
+    "parent_slug": "nissan",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nissan_370z",
+    "label": "Nissan 370Z",
+    "parent_slug": "nissan",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nissan_silvia",
+    "label": "Nissan Silvia",
+    "parent_slug": "nissan",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nissan_patrol",
+    "label": "Nissan Patrol",
+    "parent_slug": "nissan",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "honda",
+    "label": "Honda",
+    "parent_slug": "japanese_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "honda_civic_type_r",
+    "label": "Honda Civic Type R",
+    "parent_slug": "honda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "honda_nsx",
+    "label": "Honda NSX",
+    "parent_slug": "honda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "honda_s2000",
+    "label": "Honda S2000",
+    "parent_slug": "honda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "honda_integra_type_r",
+    "label": "Honda Integra Type R",
+    "parent_slug": "honda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mazda",
+    "label": "Mazda",
+    "parent_slug": "japanese_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mazda_mx_5",
+    "label": "Mazda MX-5",
+    "parent_slug": "mazda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mazda_rx_7",
+    "label": "Mazda RX-7",
+    "parent_slug": "mazda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mazda_rx_8",
+    "label": "Mazda RX-8",
+    "parent_slug": "mazda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mazda_3_mps",
+    "label": "Mazda 3 MPS",
+    "parent_slug": "mazda",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "subaru",
+    "label": "Subaru",
+    "parent_slug": "japanese_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "subaru_wrx_sti",
+    "label": "Subaru WRX STI",
+    "parent_slug": "subaru",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "subaru_brz",
+    "label": "Subaru BRZ",
+    "parent_slug": "subaru",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "subaru_forester_xt",
+    "label": "Subaru Forester XT",
+    "parent_slug": "subaru",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "american_cars",
+    "label": "American Cars",
+    "parent_slug": "automotive",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ford",
+    "label": "Ford",
+    "parent_slug": "american_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ford_mustang",
+    "label": "Ford Mustang",
+    "parent_slug": "ford",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ford_gt",
+    "label": "Ford GT",
+    "parent_slug": "ford",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ford_focus_rs",
+    "label": "Ford Focus RS",
+    "parent_slug": "ford",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ford_f_150_raptor",
+    "label": "Ford F-150 Raptor",
+    "parent_slug": "ford",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "chevrolet",
+    "label": "Chevrolet",
+    "parent_slug": "american_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "chevrolet_corvette",
+    "label": "Chevrolet Corvette",
+    "parent_slug": "chevrolet",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "chevrolet_camaro",
+    "label": "Chevrolet Camaro",
+    "parent_slug": "chevrolet",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "chevrolet_silverado",
+    "label": "Chevrolet Silverado",
+    "parent_slug": "chevrolet",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dodge",
+    "label": "Dodge",
+    "parent_slug": "american_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dodge_challenger",
+    "label": "Dodge Challenger",
+    "parent_slug": "dodge",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dodge_charger",
+    "label": "Dodge Charger",
+    "parent_slug": "dodge",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dodge_viper",
+    "label": "Dodge Viper",
+    "parent_slug": "dodge",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ram_trx",
+    "label": "RAM TRX",
+    "parent_slug": "dodge",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tesla",
+    "label": "Tesla",
+    "parent_slug": "american_cars",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tesla_model_3",
+    "label": "Tesla Model 3",
+    "parent_slug": "tesla",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tesla_model_s_plaid",
+    "label": "Tesla Model S Plaid",
+    "parent_slug": "tesla",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tesla_model_x",
+    "label": "Tesla Model X",
+    "parent_slug": "tesla",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tesla_cybertruck",
+    "label": "Tesla Cybertruck",
+    "parent_slug": "tesla",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "car_culture",
+    "label": "Car Culture",
+    "parent_slug": "automotive",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tuning",
+    "label": "Tuning",
+    "parent_slug": "car_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "engine_tuning",
+    "label": "Engine Tuning",
+    "parent_slug": "tuning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "suspension_tuning",
+    "label": "Suspension Tuning",
+    "parent_slug": "tuning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "exhaust_mods",
+    "label": "Exhaust Mods",
+    "parent_slug": "tuning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ecu_remaps",
+    "label": "ECU Remaps",
+    "parent_slug": "tuning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "widebody_kits",
+    "label": "Widebody Kits",
+    "parent_slug": "tuning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "motorsport",
+    "label": "Motorsport",
+    "parent_slug": "car_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "formula_1",
+    "label": "Formula 1",
+    "parent_slug": "motorsport",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "wrc_rally",
+    "label": "WRC Rally",
+    "parent_slug": "motorsport",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drifting",
+    "label": "Drifting",
+    "parent_slug": "motorsport",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "track_days",
+    "label": "Track Days",
+    "parent_slug": "motorsport",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "le_mans",
+    "label": "Le Mans",
+    "parent_slug": "motorsport",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nascar",
+    "label": "NASCAR",
+    "parent_slug": "motorsport",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "offroad",
+    "label": "Offroad",
+    "parent_slug": "car_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "overlanding",
+    "label": "Overlanding",
+    "parent_slug": "offroad",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rock_crawling",
+    "label": "Rock Crawling",
+    "parent_slug": "offroad",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "desert_racing",
+    "label": "Desert Racing",
+    "parent_slug": "offroad",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "jeep_builds",
+    "label": "Jeep Builds",
+    "parent_slug": "offroad",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "reviews_media",
+    "label": "Reviews & Media",
+    "parent_slug": "car_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "car_reviews",
+    "label": "Car Reviews",
+    "parent_slug": "reviews_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "detailing",
+    "label": "Detailing",
+    "parent_slug": "reviews_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "exhaust_sound",
+    "label": "Exhaust Sound",
+    "parent_slug": "reviews_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "project_cars",
+    "label": "Project Cars",
+    "parent_slug": "reviews_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "car_spotting",
+    "label": "Car Spotting",
+    "parent_slug": "reviews_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "gaming",
+    "label": "Gaming",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "competitive_games",
+    "label": "Competitive Games",
+    "parent_slug": "gaming",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fps_games",
+    "label": "FPS Games",
+    "parent_slug": "competitive_games",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "counter_strike_2",
+    "label": "Counter-Strike 2",
+    "parent_slug": "fps_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "valorant",
+    "label": "Valorant",
+    "parent_slug": "fps_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rainbow_six_siege",
+    "label": "Rainbow Six Siege",
+    "parent_slug": "fps_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "overwatch_2",
+    "label": "Overwatch 2",
+    "parent_slug": "fps_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "apex_legends",
+    "label": "Apex Legends",
+    "parent_slug": "fps_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "call_of_duty",
+    "label": "Call of Duty",
+    "parent_slug": "fps_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "moba_games",
+    "label": "MOBA Games",
+    "parent_slug": "competitive_games",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "league_of_legends",
+    "label": "League of Legends",
+    "parent_slug": "moba_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dota_2",
+    "label": "Dota 2",
+    "parent_slug": "moba_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "smite",
+    "label": "Smite",
+    "parent_slug": "moba_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sports_games",
+    "label": "Sports Games",
+    "parent_slug": "competitive_games",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ea_fc",
+    "label": "EA FC",
+    "parent_slug": "sports_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nba_2k",
+    "label": "NBA 2K",
+    "parent_slug": "sports_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rocket_league",
+    "label": "Rocket League",
+    "parent_slug": "sports_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "f1_game_series",
+    "label": "F1 Game Series",
+    "parent_slug": "sports_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fighting_games",
+    "label": "Fighting Games",
+    "parent_slug": "competitive_games",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tekken",
+    "label": "Tekken",
+    "parent_slug": "fighting_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "street_fighter",
+    "label": "Street Fighter",
+    "parent_slug": "fighting_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mortal_kombat",
+    "label": "Mortal Kombat",
+    "parent_slug": "fighting_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "super_smash_bros",
+    "label": "Super Smash Bros.",
+    "parent_slug": "fighting_games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "story_adventure",
+    "label": "Story & Adventure",
+    "parent_slug": "gaming",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rpg",
+    "label": "RPG",
+    "parent_slug": "story_adventure",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "the_witcher_3",
+    "label": "The Witcher 3",
+    "parent_slug": "rpg",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cyberpunk_2077",
+    "label": "Cyberpunk 2077",
+    "parent_slug": "rpg",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "skyrim",
+    "label": "Skyrim",
+    "parent_slug": "rpg",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "baldur_s_gate_3",
+    "label": "Baldur's Gate 3",
+    "parent_slug": "rpg",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mass_effect",
+    "label": "Mass Effect",
+    "parent_slug": "rpg",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "action_adventure",
+    "label": "Action Adventure",
+    "parent_slug": "story_adventure",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "red_dead_redemption_2",
+    "label": "Red Dead Redemption 2",
+    "parent_slug": "action_adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "god_of_war",
+    "label": "God of War",
+    "parent_slug": "action_adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "uncharted",
+    "label": "Uncharted",
+    "parent_slug": "action_adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tomb_raider",
+    "label": "Tomb Raider",
+    "parent_slug": "action_adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "horror",
+    "label": "Horror",
+    "parent_slug": "story_adventure",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "resident_evil",
+    "label": "Resident Evil",
+    "parent_slug": "horror",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "silent_hill",
+    "label": "Silent Hill",
+    "parent_slug": "horror",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "outlast",
+    "label": "Outlast",
+    "parent_slug": "horror",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dead_space",
+    "label": "Dead Space",
+    "parent_slug": "horror",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "soulslike",
+    "label": "Soulslike",
+    "parent_slug": "story_adventure",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dark_souls",
+    "label": "Dark Souls",
+    "parent_slug": "soulslike",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "elden_ring",
+    "label": "Elden Ring",
+    "parent_slug": "soulslike",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sekiro",
+    "label": "Sekiro",
+    "parent_slug": "soulslike",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bloodborne",
+    "label": "Bloodborne",
+    "parent_slug": "soulslike",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "strategy_sim",
+    "label": "Strategy & Sim",
+    "parent_slug": "gaming",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "strategy",
+    "label": "Strategy",
+    "parent_slug": "strategy_sim",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "civilization",
+    "label": "Civilization",
+    "parent_slug": "strategy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "age_of_empires",
+    "label": "Age of Empires",
+    "parent_slug": "strategy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "crusader_kings",
+    "label": "Crusader Kings",
+    "parent_slug": "strategy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "europa_universalis",
+    "label": "Europa Universalis",
+    "parent_slug": "strategy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "starcraft",
+    "label": "StarCraft",
+    "parent_slug": "strategy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "simulation",
+    "label": "Simulation",
+    "parent_slug": "strategy_sim",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "the_sims",
+    "label": "The Sims",
+    "parent_slug": "simulation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cities_skylines",
+    "label": "Cities Skylines",
+    "parent_slug": "simulation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "microsoft_flight_simulator",
+    "label": "Microsoft Flight Simulator",
+    "parent_slug": "simulation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "euro_truck_simulator_2",
+    "label": "Euro Truck Simulator 2",
+    "parent_slug": "simulation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "football_manager",
+    "label": "Football Manager",
+    "parent_slug": "simulation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "racing_sims",
+    "label": "Racing Sims",
+    "parent_slug": "strategy_sim",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "assetto_corsa",
+    "label": "Assetto Corsa",
+    "parent_slug": "racing_sims",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "iracing",
+    "label": "iRacing",
+    "parent_slug": "racing_sims",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "gran_turismo",
+    "label": "Gran Turismo",
+    "parent_slug": "racing_sims",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "forza_motorsport",
+    "label": "Forza Motorsport",
+    "parent_slug": "racing_sims",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sandbox_survival",
+    "label": "Sandbox & Survival",
+    "parent_slug": "strategy_sim",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "minecraft",
+    "label": "Minecraft",
+    "parent_slug": "sandbox_survival",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "terraria",
+    "label": "Terraria",
+    "parent_slug": "sandbox_survival",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rust",
+    "label": "Rust",
+    "parent_slug": "sandbox_survival",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "valheim",
+    "label": "Valheim",
+    "parent_slug": "sandbox_survival",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ark_survival_evolved",
+    "label": "Ark Survival Evolved",
+    "parent_slug": "sandbox_survival",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "gaming_platforms",
+    "label": "Gaming Platforms",
+    "parent_slug": "gaming",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pc_gaming",
+    "label": "PC Gaming",
+    "parent_slug": "gaming_platforms",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "steam",
+    "label": "Steam",
+    "parent_slug": "pc_gaming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "modding",
+    "label": "Modding",
+    "parent_slug": "pc_gaming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "indie_games",
+    "label": "Indie Games",
+    "parent_slug": "pc_gaming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "gaming_pcs",
+    "label": "Gaming PCs",
+    "parent_slug": "pc_gaming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "playstation",
+    "label": "PlayStation",
+    "parent_slug": "gaming_platforms",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ps5",
+    "label": "PS5",
+    "parent_slug": "playstation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "playstation_exclusives",
+    "label": "PlayStation Exclusives",
+    "parent_slug": "playstation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "xbox",
+    "label": "Xbox",
+    "parent_slug": "gaming_platforms",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "xbox_series_x",
+    "label": "Xbox Series X",
+    "parent_slug": "xbox",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "game_pass",
+    "label": "Game Pass",
+    "parent_slug": "xbox",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nintendo",
+    "label": "Nintendo",
+    "parent_slug": "gaming_platforms",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nintendo_switch",
+    "label": "Nintendo Switch",
+    "parent_slug": "nintendo",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "zelda_series",
+    "label": "Zelda Series",
+    "parent_slug": "nintendo",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mario_series",
+    "label": "Mario Series",
+    "parent_slug": "nintendo",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pok_mon_games",
+    "label": "Pokémon Games",
+    "parent_slug": "nintendo",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sports_fitness",
+    "label": "Sports Fitness",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "gym_training",
+    "label": "Gym Training",
+    "parent_slug": "sports_fitness",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "strength_training",
+    "label": "Strength Training",
+    "parent_slug": "gym_training",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "progressive_overload",
+    "label": "Progressive Overload",
+    "parent_slug": "strength_training",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "free_weights",
+    "label": "Free Weights",
+    "parent_slug": "strength_training",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "machine_training",
+    "label": "Machine Training",
+    "parent_slug": "strength_training",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "workout_splits",
+    "label": "Workout Splits",
+    "parent_slug": "strength_training",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bodybuilding",
+    "label": "Bodybuilding",
+    "parent_slug": "gym_training",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hypertrophy_training",
+    "label": "Hypertrophy Training",
+    "parent_slug": "bodybuilding",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cutting",
+    "label": "Cutting",
+    "parent_slug": "bodybuilding",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bulking",
+    "label": "Bulking",
+    "parent_slug": "bodybuilding",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "posing",
+    "label": "Posing",
+    "parent_slug": "bodybuilding",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "classic_physique",
+    "label": "Classic Physique",
+    "parent_slug": "bodybuilding",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "power_sports",
+    "label": "Power Sports",
+    "parent_slug": "gym_training",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "powerlifting",
+    "label": "Powerlifting",
+    "parent_slug": "power_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "olympic_weightlifting",
+    "label": "Olympic Weightlifting",
+    "parent_slug": "power_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "strongman",
+    "label": "Strongman",
+    "parent_slug": "power_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "recovery",
+    "label": "Recovery",
+    "parent_slug": "gym_training",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "stretching",
+    "label": "Stretching",
+    "parent_slug": "recovery",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mobility",
+    "label": "Mobility",
+    "parent_slug": "recovery",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sports_massage",
+    "label": "Sports Massage",
+    "parent_slug": "recovery",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sauna_recovery",
+    "label": "Sauna Recovery",
+    "parent_slug": "recovery",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cardio_endurance",
+    "label": "Cardio & Endurance",
+    "parent_slug": "sports_fitness",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "running",
+    "label": "Running",
+    "parent_slug": "cardio_endurance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "5k_running",
+    "label": "5K Running",
+    "parent_slug": "running",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "10k_running",
+    "label": "10K Running",
+    "parent_slug": "running",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "half_marathon",
+    "label": "Half Marathon",
+    "parent_slug": "running",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "trail_running",
+    "label": "Trail Running",
+    "parent_slug": "running",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cycling",
+    "label": "Cycling",
+    "parent_slug": "cardio_endurance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "road_cycling",
+    "label": "Road Cycling",
+    "parent_slug": "cycling",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mountain_biking",
+    "label": "Mountain Biking",
+    "parent_slug": "cycling",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "indoor_cycling",
+    "label": "Indoor Cycling",
+    "parent_slug": "cycling",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "swimming",
+    "label": "Swimming",
+    "parent_slug": "cardio_endurance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pool_swimming",
+    "label": "Pool Swimming",
+    "parent_slug": "swimming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "open_water_swimming",
+    "label": "Open Water Swimming",
+    "parent_slug": "swimming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "technique_drills",
+    "label": "Technique Drills",
+    "parent_slug": "swimming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "triathlon",
+    "label": "Triathlon",
+    "parent_slug": "cardio_endurance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sprint_triathlon",
+    "label": "Sprint Triathlon",
+    "parent_slug": "triathlon",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ironman",
+    "label": "Ironman",
+    "parent_slug": "triathlon",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "brick_workouts",
+    "label": "Brick Workouts",
+    "parent_slug": "triathlon",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ball_sports",
+    "label": "Ball Sports",
+    "parent_slug": "sports_fitness",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "football",
+    "label": "Football",
+    "parent_slug": "ball_sports",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "premier_league",
+    "label": "Premier League",
+    "parent_slug": "football",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "champions_league",
+    "label": "Champions League",
+    "parent_slug": "football",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "five_a_side_football",
+    "label": "Five-a-side Football",
+    "parent_slug": "football",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fantasy_football",
+    "label": "Fantasy Football",
+    "parent_slug": "football",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "basketball",
+    "label": "Basketball",
+    "parent_slug": "ball_sports",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nba",
+    "label": "NBA",
+    "parent_slug": "basketball",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "euroleague",
+    "label": "EuroLeague",
+    "parent_slug": "basketball",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "streetball",
+    "label": "Streetball",
+    "parent_slug": "basketball",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "racket_sports",
+    "label": "Racket Sports",
+    "parent_slug": "ball_sports",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tennis",
+    "label": "Tennis",
+    "parent_slug": "racket_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "table_tennis",
+    "label": "Table Tennis",
+    "parent_slug": "racket_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "badminton",
+    "label": "Badminton",
+    "parent_slug": "racket_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "padel",
+    "label": "Padel",
+    "parent_slug": "racket_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "volleyball",
+    "label": "Volleyball",
+    "parent_slug": "ball_sports",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "indoor_volleyball",
+    "label": "Indoor Volleyball",
+    "parent_slug": "volleyball",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "beach_volleyball",
+    "label": "Beach Volleyball",
+    "parent_slug": "volleyball",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "combat_wellness",
+    "label": "Combat & Wellness",
+    "parent_slug": "sports_fitness",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "combat_sports",
+    "label": "Combat Sports",
+    "parent_slug": "combat_wellness",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "boxing",
+    "label": "Boxing",
+    "parent_slug": "combat_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mma",
+    "label": "MMA",
+    "parent_slug": "combat_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "muay_thai",
+    "label": "Muay Thai",
+    "parent_slug": "combat_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "kickboxing",
+    "label": "Kickboxing",
+    "parent_slug": "combat_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "wrestling",
+    "label": "Wrestling",
+    "parent_slug": "combat_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "brazilian_jiu_jitsu",
+    "label": "Brazilian Jiu-Jitsu",
+    "parent_slug": "combat_sports",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mind_body",
+    "label": "Mind & Body",
+    "parent_slug": "combat_wellness",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "yoga",
+    "label": "Yoga",
+    "parent_slug": "mind_body",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pilates",
+    "label": "Pilates",
+    "parent_slug": "mind_body",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "breathwork",
+    "label": "Breathwork",
+    "parent_slug": "mind_body",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "meditation",
+    "label": "Meditation",
+    "parent_slug": "mind_body",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nutrition",
+    "label": "Nutrition",
+    "parent_slug": "combat_wellness",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "meal_prep",
+    "label": "Meal Prep",
+    "parent_slug": "nutrition",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sports_nutrition",
+    "label": "Sports Nutrition",
+    "parent_slug": "nutrition",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "high_protein_diets",
+    "label": "High Protein Diets",
+    "parent_slug": "nutrition",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "supplements",
+    "label": "Supplements",
+    "parent_slug": "nutrition",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "technology",
+    "label": "Technology",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "programming",
+    "label": "Programming",
+    "parent_slug": "technology",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "backend_development",
+    "label": "Backend Development",
+    "parent_slug": "programming",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "java",
+    "label": "Java",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "spring_boot",
+    "label": "Spring Boot",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "c",
+    "label": "C#",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "net",
+    "label": ".NET",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "node_js",
+    "label": "Node.js",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "go",
+    "label": "Go",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "python_backend",
+    "label": "Python Backend",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rest_apis",
+    "label": "REST APIs",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "microservices",
+    "label": "Microservices",
+    "parent_slug": "backend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "frontend_development",
+    "label": "Frontend Development",
+    "parent_slug": "programming",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "react",
+    "label": "React",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "angular",
+    "label": "Angular",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "vue",
+    "label": "Vue",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "typescript",
+    "label": "TypeScript",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "javascript",
+    "label": "JavaScript",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "html_css",
+    "label": "HTML & CSS",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "blazor",
+    "label": "Blazor",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "next_js",
+    "label": "Next.js",
+    "parent_slug": "frontend_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mobile_development",
+    "label": "Mobile Development",
+    "parent_slug": "programming",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "android",
+    "label": "Android",
+    "parent_slug": "mobile_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "kotlin",
+    "label": "Kotlin",
+    "parent_slug": "mobile_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "flutter",
+    "label": "Flutter",
+    "parent_slug": "mobile_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "react_native",
+    "label": "React Native",
+    "parent_slug": "mobile_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ios_development",
+    "label": "iOS Development",
+    "parent_slug": "mobile_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "swift",
+    "label": "Swift",
+    "parent_slug": "mobile_development",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "data_ai",
+    "label": "Data & AI",
+    "parent_slug": "programming",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "machine_learning",
+    "label": "Machine Learning",
+    "parent_slug": "data_ai",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "deep_learning",
+    "label": "Deep Learning",
+    "parent_slug": "data_ai",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "data_science",
+    "label": "Data Science",
+    "parent_slug": "data_ai",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "computer_vision",
+    "label": "Computer Vision",
+    "parent_slug": "data_ai",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nlp",
+    "label": "NLP",
+    "parent_slug": "data_ai",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "prompt_engineering",
+    "label": "Prompt Engineering",
+    "parent_slug": "data_ai",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "devops_cloud",
+    "label": "DevOps & Cloud",
+    "parent_slug": "programming",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "docker",
+    "label": "Docker",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "kubernetes",
+    "label": "Kubernetes",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ci_cd",
+    "label": "CI/CD",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "aws",
+    "label": "AWS",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "azure",
+    "label": "Azure",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "google_cloud",
+    "label": "Google Cloud",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "terraform",
+    "label": "Terraform",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "linux",
+    "label": "Linux",
+    "parent_slug": "devops_cloud",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hardware_devices",
+    "label": "Hardware & Devices",
+    "parent_slug": "technology",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pc_hardware",
+    "label": "PC Hardware",
+    "parent_slug": "hardware_devices",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pc_building",
+    "label": "PC Building",
+    "parent_slug": "pc_hardware",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "gpus",
+    "label": "GPUs",
+    "parent_slug": "pc_hardware",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cpus",
+    "label": "CPUs",
+    "parent_slug": "pc_hardware",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "custom_water_cooling",
+    "label": "Custom Water Cooling",
+    "parent_slug": "pc_hardware",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mechanical_keyboards",
+    "label": "Mechanical Keyboards",
+    "parent_slug": "pc_hardware",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "gaming_mice",
+    "label": "Gaming Mice",
+    "parent_slug": "pc_hardware",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audio_gear",
+    "label": "Audio Gear",
+    "parent_slug": "hardware_devices",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "headphones",
+    "label": "Headphones",
+    "parent_slug": "audio_gear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "studio_monitors",
+    "label": "Studio Monitors",
+    "parent_slug": "audio_gear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dacs_amps",
+    "label": "DACs & Amps",
+    "parent_slug": "audio_gear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "microphones",
+    "label": "Microphones",
+    "parent_slug": "audio_gear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "smartphones",
+    "label": "Smartphones",
+    "parent_slug": "hardware_devices",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "android_phones",
+    "label": "Android Phones",
+    "parent_slug": "smartphones",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "iphone",
+    "label": "iPhone",
+    "parent_slug": "smartphones",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "phone_photography",
+    "label": "Phone Photography",
+    "parent_slug": "smartphones",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "wearables",
+    "label": "Wearables",
+    "parent_slug": "smartphones",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "smart_home",
+    "label": "Smart Home",
+    "parent_slug": "hardware_devices",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "home_automation",
+    "label": "Home Automation",
+    "parent_slug": "smart_home",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "smart_lighting",
+    "label": "Smart Lighting",
+    "parent_slug": "smart_home",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "voice_assistants",
+    "label": "Voice Assistants",
+    "parent_slug": "smart_home",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "iot_devices",
+    "label": "IoT Devices",
+    "parent_slug": "smart_home",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tech_topics",
+    "label": "Tech Topics",
+    "parent_slug": "technology",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cybersecurity",
+    "label": "Cybersecurity",
+    "parent_slug": "tech_topics",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "network_security",
+    "label": "Network Security",
+    "parent_slug": "cybersecurity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ethical_hacking",
+    "label": "Ethical Hacking",
+    "parent_slug": "cybersecurity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "privacy_tools",
+    "label": "Privacy Tools",
+    "parent_slug": "cybersecurity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "password_managers",
+    "label": "Password Managers",
+    "parent_slug": "cybersecurity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "startups",
+    "label": "Startups",
+    "parent_slug": "tech_topics",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "saas",
+    "label": "SaaS",
+    "parent_slug": "startups",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tech_entrepreneurship",
+    "label": "Tech Entrepreneurship",
+    "parent_slug": "startups",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mvp_building",
+    "label": "MVP Building",
+    "parent_slug": "startups",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "product_strategy",
+    "label": "Product Strategy",
+    "parent_slug": "startups",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "design",
+    "label": "Design",
+    "parent_slug": "tech_topics",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ui_design",
+    "label": "UI Design",
+    "parent_slug": "design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ux_design",
+    "label": "UX Design",
+    "parent_slug": "design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "product_design",
+    "label": "Product Design",
+    "parent_slug": "design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "design_systems",
+    "label": "Design Systems",
+    "parent_slug": "design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "emerging_tech",
+    "label": "Emerging Tech",
+    "parent_slug": "tech_topics",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "robotics",
+    "label": "Robotics",
+    "parent_slug": "emerging_tech",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ar_vr",
+    "label": "AR/VR",
+    "parent_slug": "emerging_tech",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "blockchain",
+    "label": "Blockchain",
+    "parent_slug": "emerging_tech",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "3d_printing",
+    "label": "3D Printing",
+    "parent_slug": "emerging_tech",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "music_audio",
+    "label": "Music Audio",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "genres",
+    "label": "Genres",
+    "parent_slug": "music_audio",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rap_hip_hop",
+    "label": "Rap & Hip-Hop",
+    "parent_slug": "genres",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "trap",
+    "label": "Trap",
+    "parent_slug": "rap_hip_hop",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "boom_bap",
+    "label": "Boom Bap",
+    "parent_slug": "rap_hip_hop",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drill",
+    "label": "Drill",
+    "parent_slug": "rap_hip_hop",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "conscious_rap",
+    "label": "Conscious Rap",
+    "parent_slug": "rap_hip_hop",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "freestyle_battles",
+    "label": "Freestyle Battles",
+    "parent_slug": "rap_hip_hop",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rock_metal",
+    "label": "Rock & Metal",
+    "parent_slug": "genres",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "classic_rock",
+    "label": "Classic Rock",
+    "parent_slug": "rock_metal",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "alternative_rock",
+    "label": "Alternative Rock",
+    "parent_slug": "rock_metal",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "metalcore",
+    "label": "Metalcore",
+    "parent_slug": "rock_metal",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "heavy_metal",
+    "label": "Heavy Metal",
+    "parent_slug": "rock_metal",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "progressive_metal",
+    "label": "Progressive Metal",
+    "parent_slug": "rock_metal",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "electronic",
+    "label": "Electronic",
+    "parent_slug": "genres",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "house",
+    "label": "House",
+    "parent_slug": "electronic",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "techno",
+    "label": "Techno",
+    "parent_slug": "electronic",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drum_and_bass",
+    "label": "Drum and Bass",
+    "parent_slug": "electronic",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "trance",
+    "label": "Trance",
+    "parent_slug": "electronic",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dubstep",
+    "label": "Dubstep",
+    "parent_slug": "electronic",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "lo_fi_beats",
+    "label": "Lo-fi Beats",
+    "parent_slug": "electronic",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pop_r_b",
+    "label": "Pop & R&B",
+    "parent_slug": "genres",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mainstream_pop",
+    "label": "Mainstream Pop",
+    "parent_slug": "pop_r_b",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "indie_pop",
+    "label": "Indie Pop",
+    "parent_slug": "pop_r_b",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "r_b",
+    "label": "R&B",
+    "parent_slug": "pop_r_b",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "k_pop",
+    "label": "K-pop",
+    "parent_slug": "pop_r_b",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "jazz_classical",
+    "label": "Jazz & Classical",
+    "parent_slug": "genres",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "jazz",
+    "label": "Jazz",
+    "parent_slug": "jazz_classical",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "blues",
+    "label": "Blues",
+    "parent_slug": "jazz_classical",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "classical_music",
+    "label": "Classical Music",
+    "parent_slug": "jazz_classical",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "film_scores",
+    "label": "Film Scores",
+    "parent_slug": "jazz_classical",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "creation_performance",
+    "label": "Creation & Performance",
+    "parent_slug": "music_audio",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "instruments",
+    "label": "Instruments",
+    "parent_slug": "creation_performance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "guitar",
+    "label": "Guitar",
+    "parent_slug": "instruments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "piano",
+    "label": "Piano",
+    "parent_slug": "instruments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drums",
+    "label": "Drums",
+    "parent_slug": "instruments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bass_guitar",
+    "label": "Bass Guitar",
+    "parent_slug": "instruments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "violin",
+    "label": "Violin",
+    "parent_slug": "instruments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "music_creation",
+    "label": "Music Creation",
+    "parent_slug": "creation_performance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "music_production",
+    "label": "Music Production",
+    "parent_slug": "music_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "djing",
+    "label": "DJing",
+    "parent_slug": "music_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "songwriting",
+    "label": "Songwriting",
+    "parent_slug": "music_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "beatmaking",
+    "label": "Beatmaking",
+    "parent_slug": "music_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mixing_mastering",
+    "label": "Mixing & Mastering",
+    "parent_slug": "music_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "performance",
+    "label": "Performance",
+    "parent_slug": "creation_performance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "live_concerts",
+    "label": "Live Concerts",
+    "parent_slug": "performance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "festivals",
+    "label": "Festivals",
+    "parent_slug": "performance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "busking",
+    "label": "Busking",
+    "parent_slug": "performance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "choir_singing",
+    "label": "Choir Singing",
+    "parent_slug": "performance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "listening_culture",
+    "label": "Listening Culture",
+    "parent_slug": "music_audio",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "formats",
+    "label": "Formats",
+    "parent_slug": "listening_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "spotify_playlists",
+    "label": "Spotify Playlists",
+    "parent_slug": "formats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "vinyl_records",
+    "label": "Vinyl Records",
+    "parent_slug": "formats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hi_fi_audio",
+    "label": "Hi-Fi Audio",
+    "parent_slug": "formats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "album_listening",
+    "label": "Album Listening",
+    "parent_slug": "formats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "discovery",
+    "label": "Discovery",
+    "parent_slug": "listening_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "music_reviews",
+    "label": "Music Reviews",
+    "parent_slug": "discovery",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "artist_interviews",
+    "label": "Artist Interviews",
+    "parent_slug": "discovery",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tiny_desk_concerts",
+    "label": "Tiny Desk Concerts",
+    "parent_slug": "discovery",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "movies_series_anime",
+    "label": "Movies Series Anime",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "movies",
+    "label": "Movies",
+    "parent_slug": "movies_series_anime",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "movies_genres",
+    "label": "Genres",
+    "parent_slug": "movies",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "action_movies",
+    "label": "Action Movies",
+    "parent_slug": "movies_genres",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "comedy_movies",
+    "label": "Comedy Movies",
+    "parent_slug": "movies_genres",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "horror_movies",
+    "label": "Horror Movies",
+    "parent_slug": "movies_genres",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "thriller_movies",
+    "label": "Thriller Movies",
+    "parent_slug": "movies_genres",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sci_fi_movies",
+    "label": "Sci-Fi Movies",
+    "parent_slug": "movies_genres",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drama_movies",
+    "label": "Drama Movies",
+    "parent_slug": "movies_genres",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "romance_movies",
+    "label": "Romance Movies",
+    "parent_slug": "movies_genres",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "styles",
+    "label": "Styles",
+    "parent_slug": "movies",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "indie_films",
+    "label": "Indie Films",
+    "parent_slug": "styles",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cult_classics",
+    "label": "Cult Classics",
+    "parent_slug": "styles",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "animated_movies",
+    "label": "Animated Movies",
+    "parent_slug": "styles",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "documentary_films",
+    "label": "Documentary Films",
+    "parent_slug": "styles",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "film_noir",
+    "label": "Film Noir",
+    "parent_slug": "styles",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "franchises",
+    "label": "Franchises",
+    "parent_slug": "movies",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "marvel_movies",
+    "label": "Marvel Movies",
+    "parent_slug": "franchises",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "star_wars",
+    "label": "Star Wars",
+    "parent_slug": "franchises",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "harry_potter",
+    "label": "Harry Potter",
+    "parent_slug": "franchises",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "lord_of_the_rings",
+    "label": "Lord of the Rings",
+    "parent_slug": "franchises",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "james_bond",
+    "label": "James Bond",
+    "parent_slug": "franchises",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tv_streaming",
+    "label": "TV & Streaming",
+    "parent_slug": "movies_series_anime",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tv_series",
+    "label": "TV Series",
+    "parent_slug": "tv_streaming",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "crime_series",
+    "label": "Crime Series",
+    "parent_slug": "tv_series",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fantasy_series",
+    "label": "Fantasy Series",
+    "parent_slug": "tv_series",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sitcoms",
+    "label": "Sitcoms",
+    "parent_slug": "tv_series",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drama_series",
+    "label": "Drama Series",
+    "parent_slug": "tv_series",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mini_series",
+    "label": "Mini Series",
+    "parent_slug": "tv_series",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "k_dramas",
+    "label": "K-Dramas",
+    "parent_slug": "tv_series",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "streaming_culture",
+    "label": "Streaming Culture",
+    "parent_slug": "tv_streaming",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "netflix_shows",
+    "label": "Netflix Shows",
+    "parent_slug": "streaming_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hbo_series",
+    "label": "HBO Series",
+    "parent_slug": "streaming_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "binge_watching",
+    "label": "Binge Watching",
+    "parent_slug": "streaming_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tv_reviews",
+    "label": "TV Reviews",
+    "parent_slug": "streaming_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "anime_animation",
+    "label": "Anime & Animation",
+    "parent_slug": "movies_series_anime",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "anime_demographics",
+    "label": "Anime Demographics",
+    "parent_slug": "anime_animation",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "shonen",
+    "label": "Shonen",
+    "parent_slug": "anime_demographics",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "seinen",
+    "label": "Seinen",
+    "parent_slug": "anime_demographics",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "slice_of_life",
+    "label": "Slice of Life",
+    "parent_slug": "anime_demographics",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mecha",
+    "label": "Mecha",
+    "parent_slug": "anime_demographics",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "isekai",
+    "label": "Isekai",
+    "parent_slug": "anime_demographics",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sports_anime",
+    "label": "Sports Anime",
+    "parent_slug": "anime_demographics",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "animation",
+    "label": "Animation",
+    "parent_slug": "anime_animation",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pixar",
+    "label": "Pixar",
+    "parent_slug": "animation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "studio_ghibli",
+    "label": "Studio Ghibli",
+    "parent_slug": "animation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "anime_movies",
+    "label": "Anime Movies",
+    "parent_slug": "animation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "western_animation",
+    "label": "Western Animation",
+    "parent_slug": "animation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "film_culture",
+    "label": "Film Culture",
+    "parent_slug": "movies_series_anime",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "analysis",
+    "label": "Analysis",
+    "parent_slug": "film_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "movie_reviews",
+    "label": "Movie Reviews",
+    "parent_slug": "analysis",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "video_essays",
+    "label": "Video Essays",
+    "parent_slug": "analysis",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cinematography",
+    "label": "Cinematography",
+    "parent_slug": "analysis",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "screenwriting",
+    "label": "Screenwriting",
+    "parent_slug": "analysis",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "directors",
+    "label": "Directors",
+    "parent_slug": "analysis",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cinema",
+    "label": "Cinema",
+    "parent_slug": "film_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "going_to_the_cinema",
+    "label": "Going to the Cinema",
+    "parent_slug": "cinema",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "award_shows",
+    "label": "Award Shows",
+    "parent_slug": "cinema",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "film_festivals",
+    "label": "Film Festivals",
+    "parent_slug": "cinema",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "books_learning",
+    "label": "Books Learning",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "books",
+    "label": "Books",
+    "parent_slug": "books_learning",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fiction",
+    "label": "Fiction",
+    "parent_slug": "books",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fantasy_books",
+    "label": "Fantasy Books",
+    "parent_slug": "fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sci_fi_books",
+    "label": "Sci-Fi Books",
+    "parent_slug": "fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mystery_books",
+    "label": "Mystery Books",
+    "parent_slug": "fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "thrillers",
+    "label": "Thrillers",
+    "parent_slug": "fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "classic_literature",
+    "label": "Classic Literature",
+    "parent_slug": "fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "romance_books",
+    "label": "Romance Books",
+    "parent_slug": "fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "non_fiction",
+    "label": "Non-Fiction",
+    "parent_slug": "books",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "biographies",
+    "label": "Biographies",
+    "parent_slug": "non_fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "history_books",
+    "label": "History Books",
+    "parent_slug": "non_fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "psychology_books",
+    "label": "Psychology Books",
+    "parent_slug": "non_fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "business_books",
+    "label": "Business Books",
+    "parent_slug": "non_fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "self_help_books",
+    "label": "Self-Help Books",
+    "parent_slug": "non_fiction",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "reading_culture",
+    "label": "Reading Culture",
+    "parent_slug": "books",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "book_clubs",
+    "label": "Book Clubs",
+    "parent_slug": "reading_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "audiobooks",
+    "label": "Audiobooks",
+    "parent_slug": "reading_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "manga",
+    "label": "Manga",
+    "parent_slug": "reading_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "comics",
+    "label": "Comics",
+    "parent_slug": "reading_culture",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "humanities",
+    "label": "Humanities",
+    "parent_slug": "books_learning",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "psychology",
+    "label": "Psychology",
+    "parent_slug": "humanities",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "behavioral_psychology",
+    "label": "Behavioral Psychology",
+    "parent_slug": "psychology",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "clinical_psychology",
+    "label": "Clinical Psychology",
+    "parent_slug": "psychology",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "relationships_psychology",
+    "label": "Relationships Psychology",
+    "parent_slug": "psychology",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cognitive_science",
+    "label": "Cognitive Science",
+    "parent_slug": "psychology",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "history",
+    "label": "History",
+    "parent_slug": "humanities",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ancient_history",
+    "label": "Ancient History",
+    "parent_slug": "history",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "world_war_ii",
+    "label": "World War II",
+    "parent_slug": "history",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "medieval_history",
+    "label": "Medieval History",
+    "parent_slug": "history",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cold_war",
+    "label": "Cold War",
+    "parent_slug": "history",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "history_documentaries",
+    "label": "History Documentaries",
+    "parent_slug": "history",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "philosophy",
+    "label": "Philosophy",
+    "parent_slug": "humanities",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "stoicism",
+    "label": "Stoicism",
+    "parent_slug": "philosophy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "existentialism",
+    "label": "Existentialism",
+    "parent_slug": "philosophy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ethics",
+    "label": "Ethics",
+    "parent_slug": "philosophy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "political_philosophy",
+    "label": "Political Philosophy",
+    "parent_slug": "philosophy",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "science_learning",
+    "label": "Science & Learning",
+    "parent_slug": "books_learning",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "science",
+    "label": "Science",
+    "parent_slug": "science_learning",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "physics",
+    "label": "Physics",
+    "parent_slug": "science",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "astronomy",
+    "label": "Astronomy",
+    "parent_slug": "science",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "biology",
+    "label": "Biology",
+    "parent_slug": "science",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "chemistry",
+    "label": "Chemistry",
+    "parent_slug": "science",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "neuroscience",
+    "label": "Neuroscience",
+    "parent_slug": "science",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "languages",
+    "label": "Languages",
+    "parent_slug": "science_learning",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "english_learning",
+    "label": "English Learning",
+    "parent_slug": "languages",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "german_learning",
+    "label": "German Learning",
+    "parent_slug": "languages",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "japanese_learning",
+    "label": "Japanese Learning",
+    "parent_slug": "languages",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "spanish_learning",
+    "label": "Spanish Learning",
+    "parent_slug": "languages",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "study_skills",
+    "label": "Study Skills",
+    "parent_slug": "science_learning",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "note_taking",
+    "label": "Note Taking",
+    "parent_slug": "study_skills",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "memory_techniques",
+    "label": "Memory Techniques",
+    "parent_slug": "study_skills",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "exam_preparation",
+    "label": "Exam Preparation",
+    "parent_slug": "study_skills",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "critical_thinking",
+    "label": "Critical Thinking",
+    "parent_slug": "study_skills",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "food_drinks",
+    "label": "Food Drinks",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cooking",
+    "label": "Cooking",
+    "parent_slug": "food_drinks",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "general_cooking",
+    "label": "General Cooking",
+    "parent_slug": "cooking",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "home_cooking",
+    "label": "Home Cooking",
+    "parent_slug": "general_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "healthy_recipes",
+    "label": "Healthy Recipes",
+    "parent_slug": "general_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "general_cooking_meal_prep",
+    "label": "Meal Prep",
+    "parent_slug": "general_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "comfort_food",
+    "label": "Comfort Food",
+    "parent_slug": "general_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "quick_meals",
+    "label": "Quick Meals",
+    "parent_slug": "general_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "specialties",
+    "label": "Specialties",
+    "parent_slug": "cooking",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bbq",
+    "label": "BBQ",
+    "parent_slug": "specialties",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "baking",
+    "label": "Baking",
+    "parent_slug": "specialties",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "desserts",
+    "label": "Desserts",
+    "parent_slug": "specialties",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pasta_making",
+    "label": "Pasta Making",
+    "parent_slug": "specialties",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pizza_making",
+    "label": "Pizza Making",
+    "parent_slug": "specialties",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sushi_making",
+    "label": "Sushi Making",
+    "parent_slug": "specialties",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nutrition_cooking",
+    "label": "Nutrition Cooking",
+    "parent_slug": "cooking",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "high_protein_recipes",
+    "label": "High Protein Recipes",
+    "parent_slug": "nutrition_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "low_carb_cooking",
+    "label": "Low Carb Cooking",
+    "parent_slug": "nutrition_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "vegan_cooking",
+    "label": "Vegan Cooking",
+    "parent_slug": "nutrition_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "vegetarian_cooking",
+    "label": "Vegetarian Cooking",
+    "parent_slug": "nutrition_cooking",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cuisine",
+    "label": "Cuisine",
+    "parent_slug": "food_drinks",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "european",
+    "label": "European",
+    "parent_slug": "cuisine",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "italian_food",
+    "label": "Italian Food",
+    "parent_slug": "european",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "french_food",
+    "label": "French Food",
+    "parent_slug": "european",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "spanish_food",
+    "label": "Spanish Food",
+    "parent_slug": "european",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "greek_food",
+    "label": "Greek Food",
+    "parent_slug": "european",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "asian",
+    "label": "Asian",
+    "parent_slug": "cuisine",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "japanese_food",
+    "label": "Japanese Food",
+    "parent_slug": "asian",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "korean_food",
+    "label": "Korean Food",
+    "parent_slug": "asian",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "chinese_food",
+    "label": "Chinese Food",
+    "parent_slug": "asian",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "thai_food",
+    "label": "Thai Food",
+    "parent_slug": "asian",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "indian_food",
+    "label": "Indian Food",
+    "parent_slug": "asian",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "americas",
+    "label": "Americas",
+    "parent_slug": "cuisine",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mexican_food",
+    "label": "Mexican Food",
+    "parent_slug": "americas",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "american_bbq",
+    "label": "American BBQ",
+    "parent_slug": "americas",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "latin_american_food",
+    "label": "Latin American Food",
+    "parent_slug": "americas",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "street_food",
+    "label": "Street Food",
+    "parent_slug": "cuisine",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "burgers",
+    "label": "Burgers",
+    "parent_slug": "street_food",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tacos",
+    "label": "Tacos",
+    "parent_slug": "street_food",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "ramen",
+    "label": "Ramen",
+    "parent_slug": "street_food",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "food_markets",
+    "label": "Food Markets",
+    "parent_slug": "street_food",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drinks",
+    "label": "Drinks",
+    "parent_slug": "food_drinks",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "coffee_tea",
+    "label": "Coffee & Tea",
+    "parent_slug": "drinks",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "espresso",
+    "label": "Espresso",
+    "parent_slug": "coffee_tea",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pour_over_coffee",
+    "label": "Pour Over Coffee",
+    "parent_slug": "coffee_tea",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "matcha",
+    "label": "Matcha",
+    "parent_slug": "coffee_tea",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "specialty_coffee",
+    "label": "Specialty Coffee",
+    "parent_slug": "coffee_tea",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cocktails",
+    "label": "Cocktails",
+    "parent_slug": "drinks",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "classic_cocktails",
+    "label": "Classic Cocktails",
+    "parent_slug": "cocktails",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mixology",
+    "label": "Mixology",
+    "parent_slug": "cocktails",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "whiskey",
+    "label": "Whiskey",
+    "parent_slug": "cocktails",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "wine_tasting",
+    "label": "Wine Tasting",
+    "parent_slug": "cocktails",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "craft_beer",
+    "label": "Craft Beer",
+    "parent_slug": "cocktails",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "food_media",
+    "label": "Food Media",
+    "parent_slug": "drinks",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "food_reviews",
+    "label": "Food Reviews",
+    "parent_slug": "food_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "restaurant_discovery",
+    "label": "Restaurant Discovery",
+    "parent_slug": "food_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cooking_shows",
+    "label": "Cooking Shows",
+    "parent_slug": "food_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel_outdoors",
+    "label": "Travel Outdoors",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel",
+    "label": "Travel",
+    "parent_slug": "travel_outdoors",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "trip_types",
+    "label": "Trip Types",
+    "parent_slug": "travel",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "city_trips",
+    "label": "City Trips",
+    "parent_slug": "trip_types",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "road_trips",
+    "label": "Road Trips",
+    "parent_slug": "trip_types",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "backpacking",
+    "label": "Backpacking",
+    "parent_slug": "trip_types",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "solo_travel",
+    "label": "Solo Travel",
+    "parent_slug": "trip_types",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "luxury_travel",
+    "label": "Luxury Travel",
+    "parent_slug": "trip_types",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "budget_travel",
+    "label": "Budget Travel",
+    "parent_slug": "trip_types",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "destinations",
+    "label": "Destinations",
+    "parent_slug": "travel",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "europe_travel",
+    "label": "Europe Travel",
+    "parent_slug": "destinations",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "asia_travel",
+    "label": "Asia Travel",
+    "parent_slug": "destinations",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "us_travel",
+    "label": "US Travel",
+    "parent_slug": "destinations",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "beach_destinations",
+    "label": "Beach Destinations",
+    "parent_slug": "destinations",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mountain_destinations",
+    "label": "Mountain Destinations",
+    "parent_slug": "destinations",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel_planning",
+    "label": "Travel Planning",
+    "parent_slug": "travel",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel_hacking",
+    "label": "Travel Hacking",
+    "parent_slug": "travel_planning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "packing_tips",
+    "label": "Packing Tips",
+    "parent_slug": "travel_planning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "itinerary_planning",
+    "label": "Itinerary Planning",
+    "parent_slug": "travel_planning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "digital_nomad_life",
+    "label": "Digital Nomad Life",
+    "parent_slug": "travel_planning",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "outdoors",
+    "label": "Outdoors",
+    "parent_slug": "travel_outdoors",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nature_activities",
+    "label": "Nature Activities",
+    "parent_slug": "outdoors",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hiking",
+    "label": "Hiking",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "camping",
+    "label": "Camping",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fishing",
+    "label": "Fishing",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "climbing",
+    "label": "Climbing",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "kayaking",
+    "label": "Kayaking",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "surfing",
+    "label": "Surfing",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "skiing",
+    "label": "Skiing",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "snowboarding",
+    "label": "Snowboarding",
+    "parent_slug": "nature_activities",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "adventure",
+    "label": "Adventure",
+    "parent_slug": "outdoors",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "van_life",
+    "label": "Van Life",
+    "parent_slug": "adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "adventure_overlanding",
+    "label": "Overlanding",
+    "parent_slug": "adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "national_parks",
+    "label": "National Parks",
+    "parent_slug": "adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "wildlife_photography",
+    "label": "Wildlife Photography",
+    "parent_slug": "adventure",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel_content",
+    "label": "Travel Content",
+    "parent_slug": "travel_outdoors",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel_media",
+    "label": "Travel Media",
+    "parent_slug": "travel_content",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel_vlogs",
+    "label": "Travel Vlogs",
+    "parent_slug": "travel_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "travel_photography",
+    "label": "Travel Photography",
+    "parent_slug": "travel_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drone_footage",
+    "label": "Drone Footage",
+    "parent_slug": "travel_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "adventure_documentaries",
+    "label": "Adventure Documentaries",
+    "parent_slug": "travel_media",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fashion_style",
+    "label": "Fashion Style",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "clothing",
+    "label": "Clothing",
+    "parent_slug": "fashion_style",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "streetwear",
+    "label": "Streetwear",
+    "parent_slug": "clothing",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "oversized_fits",
+    "label": "Oversized Fits",
+    "parent_slug": "streetwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "graphic_tees",
+    "label": "Graphic Tees",
+    "parent_slug": "streetwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hoodies",
+    "label": "Hoodies",
+    "parent_slug": "streetwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cargo_pants",
+    "label": "Cargo Pants",
+    "parent_slug": "streetwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "smart_style",
+    "label": "Smart Style",
+    "parent_slug": "clothing",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "minimalist_style",
+    "label": "Minimalist Style",
+    "parent_slug": "smart_style",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "business_casual",
+    "label": "Business Casual",
+    "parent_slug": "smart_style",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tailoring",
+    "label": "Tailoring",
+    "parent_slug": "smart_style",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "old_money_style",
+    "label": "Old Money Style",
+    "parent_slug": "smart_style",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fashion_segments",
+    "label": "Fashion Segments",
+    "parent_slug": "clothing",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "luxury_fashion",
+    "label": "Luxury Fashion",
+    "parent_slug": "fashion_segments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fast_fashion",
+    "label": "Fast Fashion",
+    "parent_slug": "fashion_segments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "thrifting",
+    "label": "Thrifting",
+    "parent_slug": "fashion_segments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sustainable_fashion",
+    "label": "Sustainable Fashion",
+    "parent_slug": "fashion_segments",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "accessories",
+    "label": "Accessories",
+    "parent_slug": "fashion_style",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "footwear",
+    "label": "Footwear",
+    "parent_slug": "accessories",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sneakers",
+    "label": "Sneakers",
+    "parent_slug": "footwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "running_shoes",
+    "label": "Running Shoes",
+    "parent_slug": "footwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "boots",
+    "label": "Boots",
+    "parent_slug": "footwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "designer_shoes",
+    "label": "Designer Shoes",
+    "parent_slug": "footwear",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "watches",
+    "label": "Watches",
+    "parent_slug": "accessories",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "mechanical_watches",
+    "label": "Mechanical Watches",
+    "parent_slug": "watches",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "smartwatches",
+    "label": "Smartwatches",
+    "parent_slug": "watches",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "watch_collecting",
+    "label": "Watch Collecting",
+    "parent_slug": "watches",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "jewelry",
+    "label": "Jewelry",
+    "parent_slug": "accessories",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rings",
+    "label": "Rings",
+    "parent_slug": "jewelry",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "chains",
+    "label": "Chains",
+    "parent_slug": "jewelry",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bracelets",
+    "label": "Bracelets",
+    "parent_slug": "jewelry",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "personal_care",
+    "label": "Personal Care",
+    "parent_slug": "fashion_style",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "skincare",
+    "label": "Skincare",
+    "parent_slug": "personal_care",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "skin_routines",
+    "label": "Skin Routines",
+    "parent_slug": "skincare",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "k_beauty",
+    "label": "K-Beauty",
+    "parent_slug": "skincare",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dermatology_content",
+    "label": "Dermatology Content",
+    "parent_slug": "skincare",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "fragrances",
+    "label": "Fragrances",
+    "parent_slug": "personal_care",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "designer_fragrances",
+    "label": "Designer Fragrances",
+    "parent_slug": "fragrances",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "niche_perfumes",
+    "label": "Niche Perfumes",
+    "parent_slug": "fragrances",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cologne_reviews",
+    "label": "Cologne Reviews",
+    "parent_slug": "fragrances",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hair_grooming",
+    "label": "Hair & Grooming",
+    "parent_slug": "personal_care",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hair_styling",
+    "label": "Hair Styling",
+    "parent_slug": "hair_grooming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "barber_culture",
+    "label": "Barber Culture",
+    "parent_slug": "hair_grooming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "beard_care",
+    "label": "Beard Care",
+    "parent_slug": "hair_grooming",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "business_finance",
+    "label": "Business Finance",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "finance",
+    "label": "Finance",
+    "parent_slug": "business_finance",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "investing",
+    "label": "Investing",
+    "parent_slug": "finance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "stocks",
+    "label": "Stocks",
+    "parent_slug": "investing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "etfs",
+    "label": "ETFs",
+    "parent_slug": "investing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "index_investing",
+    "label": "Index Investing",
+    "parent_slug": "investing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "value_investing",
+    "label": "Value Investing",
+    "parent_slug": "investing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dividend_investing",
+    "label": "Dividend Investing",
+    "parent_slug": "investing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "speculative",
+    "label": "Speculative",
+    "parent_slug": "finance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "crypto",
+    "label": "Crypto",
+    "parent_slug": "speculative",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "trading",
+    "label": "Trading",
+    "parent_slug": "speculative",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "forex",
+    "label": "Forex",
+    "parent_slug": "speculative",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "options_trading",
+    "label": "Options Trading",
+    "parent_slug": "speculative",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "personal_finance",
+    "label": "Personal Finance",
+    "parent_slug": "finance",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "budgeting",
+    "label": "Budgeting",
+    "parent_slug": "personal_finance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "saving_money",
+    "label": "Saving Money",
+    "parent_slug": "personal_finance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "financial_independence",
+    "label": "Financial Independence",
+    "parent_slug": "personal_finance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "taxes",
+    "label": "Taxes",
+    "parent_slug": "personal_finance",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "business",
+    "label": "Business",
+    "parent_slug": "business_finance",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "entrepreneurship",
+    "label": "Entrepreneurship",
+    "parent_slug": "business",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "entrepreneurship_startups",
+    "label": "Startups",
+    "parent_slug": "entrepreneurship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bootstrapping",
+    "label": "Bootstrapping",
+    "parent_slug": "entrepreneurship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "side_hustles",
+    "label": "Side Hustles",
+    "parent_slug": "entrepreneurship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "saas_business",
+    "label": "SaaS Business",
+    "parent_slug": "entrepreneurship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "marketing",
+    "label": "Marketing",
+    "parent_slug": "business",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "digital_marketing",
+    "label": "Digital Marketing",
+    "parent_slug": "marketing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "seo",
+    "label": "SEO",
+    "parent_slug": "marketing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "content_marketing",
+    "label": "Content Marketing",
+    "parent_slug": "marketing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "branding",
+    "label": "Branding",
+    "parent_slug": "marketing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "social_media_marketing",
+    "label": "Social Media Marketing",
+    "parent_slug": "marketing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sales_e_commerce",
+    "label": "Sales & E-commerce",
+    "parent_slug": "business",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sales",
+    "label": "Sales",
+    "parent_slug": "sales_e_commerce",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "e_commerce",
+    "label": "E-commerce",
+    "parent_slug": "sales_e_commerce",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "amazon_fba",
+    "label": "Amazon FBA",
+    "parent_slug": "sales_e_commerce",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "shopify",
+    "label": "Shopify",
+    "parent_slug": "sales_e_commerce",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "b2b_sales",
+    "label": "B2B Sales",
+    "parent_slug": "sales_e_commerce",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "real_estate",
+    "label": "Real Estate",
+    "parent_slug": "business",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "real_estate_investing",
+    "label": "Real Estate Investing",
+    "parent_slug": "real_estate",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "property_management",
+    "label": "Property Management",
+    "parent_slug": "real_estate",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "interior_investment",
+    "label": "Interior Investment",
+    "parent_slug": "real_estate",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "work_productivity",
+    "label": "Work & Productivity",
+    "parent_slug": "business_finance",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "career",
+    "label": "Career",
+    "parent_slug": "work_productivity",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "career_growth",
+    "label": "Career Growth",
+    "parent_slug": "career",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "negotiation",
+    "label": "Negotiation",
+    "parent_slug": "career",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "leadership",
+    "label": "Leadership",
+    "parent_slug": "career",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "public_speaking",
+    "label": "Public Speaking",
+    "parent_slug": "career",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "productivity",
+    "label": "Productivity",
+    "parent_slug": "work_productivity",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "time_management",
+    "label": "Time Management",
+    "parent_slug": "productivity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "notion",
+    "label": "Notion",
+    "parent_slug": "productivity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "obsidian",
+    "label": "Obsidian",
+    "parent_slug": "productivity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "deep_work",
+    "label": "Deep Work",
+    "parent_slug": "productivity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "goal_setting",
+    "label": "Goal Setting",
+    "parent_slug": "productivity",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "art_creation",
+    "label": "Art Creation",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "visual_art",
+    "label": "Visual Art",
+    "parent_slug": "art_creation",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drawing_painting",
+    "label": "Drawing & Painting",
+    "parent_slug": "visual_art",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "sketching",
+    "label": "Sketching",
+    "parent_slug": "drawing_painting",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "digital_painting",
+    "label": "Digital Painting",
+    "parent_slug": "drawing_painting",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "watercolor",
+    "label": "Watercolor",
+    "parent_slug": "drawing_painting",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "character_art",
+    "label": "Character Art",
+    "parent_slug": "drawing_painting",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "concept_art",
+    "label": "Concept Art",
+    "parent_slug": "drawing_painting",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "visual_art_design",
+    "label": "Design",
+    "parent_slug": "visual_art",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "graphic_design",
+    "label": "Graphic Design",
+    "parent_slug": "visual_art_design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "brand_design",
+    "label": "Brand Design",
+    "parent_slug": "visual_art_design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "typography",
+    "label": "Typography",
+    "parent_slug": "visual_art_design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "poster_design",
+    "label": "Poster Design",
+    "parent_slug": "visual_art_design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "motion_design",
+    "label": "Motion Design",
+    "parent_slug": "visual_art_design",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "3d",
+    "label": "3D",
+    "parent_slug": "visual_art",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "3d_modeling",
+    "label": "3D Modeling",
+    "parent_slug": "3d",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "blender",
+    "label": "Blender",
+    "parent_slug": "3d",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "game_assets",
+    "label": "Game Assets",
+    "parent_slug": "3d",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rendering",
+    "label": "Rendering",
+    "parent_slug": "3d",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "photo_video",
+    "label": "Photo & Video",
+    "parent_slug": "art_creation",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "photography",
+    "label": "Photography",
+    "parent_slug": "photo_video",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "portrait_photography",
+    "label": "Portrait Photography",
+    "parent_slug": "photography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "street_photography",
+    "label": "Street Photography",
+    "parent_slug": "photography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "landscape_photography",
+    "label": "Landscape Photography",
+    "parent_slug": "photography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "film_photography",
+    "label": "Film Photography",
+    "parent_slug": "photography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "videography",
+    "label": "Videography",
+    "parent_slug": "photo_video",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "video_editing",
+    "label": "Video Editing",
+    "parent_slug": "videography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "color_grading",
+    "label": "Color Grading",
+    "parent_slug": "videography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "videography_cinematography",
+    "label": "Cinematography",
+    "parent_slug": "videography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "short_films",
+    "label": "Short Films",
+    "parent_slug": "videography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "drone_video",
+    "label": "Drone Video",
+    "parent_slug": "videography",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "content_creation",
+    "label": "Content Creation",
+    "parent_slug": "art_creation",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "online_creation",
+    "label": "Online Creation",
+    "parent_slug": "content_creation",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "youtube_creation",
+    "label": "YouTube Creation",
+    "parent_slug": "online_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "streaming",
+    "label": "Streaming",
+    "parent_slug": "online_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "podcasting",
+    "label": "Podcasting",
+    "parent_slug": "online_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "short_form_video",
+    "label": "Short Form Video",
+    "parent_slug": "online_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "blogging",
+    "label": "Blogging",
+    "parent_slug": "online_creation",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "writing",
+    "label": "Writing",
+    "parent_slug": "content_creation",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "creative_writing",
+    "label": "Creative Writing",
+    "parent_slug": "writing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "copywriting",
+    "label": "Copywriting",
+    "parent_slug": "writing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "writing_screenwriting",
+    "label": "Screenwriting",
+    "parent_slug": "writing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "journaling",
+    "label": "Journaling",
+    "parent_slug": "writing",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "home_lifestyle",
+    "label": "Home Lifestyle",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "home",
+    "label": "Home",
+    "parent_slug": "home_lifestyle",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "interior",
+    "label": "Interior",
+    "parent_slug": "home",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "interior_design",
+    "label": "Interior Design",
+    "parent_slug": "interior",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "minimalist_interiors",
+    "label": "Minimalist Interiors",
+    "parent_slug": "interior",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "diy_decor",
+    "label": "DIY Decor",
+    "parent_slug": "interior",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "lighting_design",
+    "label": "Lighting Design",
+    "parent_slug": "interior",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "productivity_spaces",
+    "label": "Productivity Spaces",
+    "parent_slug": "home",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "desk_setup",
+    "label": "Desk Setup",
+    "parent_slug": "productivity_spaces",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "home_office",
+    "label": "Home Office",
+    "parent_slug": "productivity_spaces",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cable_management",
+    "label": "Cable Management",
+    "parent_slug": "productivity_spaces",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "workspace_ergonomics",
+    "label": "Workspace Ergonomics",
+    "parent_slug": "productivity_spaces",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "home_improvement",
+    "label": "Home Improvement",
+    "parent_slug": "home",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "diy_projects",
+    "label": "DIY Projects",
+    "parent_slug": "home_improvement",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "tool_reviews",
+    "label": "Tool Reviews",
+    "parent_slug": "home_improvement",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "organization",
+    "label": "Organization",
+    "parent_slug": "home_improvement",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cleaning_routines",
+    "label": "Cleaning Routines",
+    "parent_slug": "home_improvement",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "lifestyle",
+    "label": "Lifestyle",
+    "parent_slug": "home_lifestyle",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "minimalism",
+    "label": "Minimalism",
+    "parent_slug": "lifestyle",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "decluttering",
+    "label": "Decluttering",
+    "parent_slug": "minimalism",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "intentional_living",
+    "label": "Intentional Living",
+    "parent_slug": "minimalism",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "capsule_wardrobe",
+    "label": "Capsule Wardrobe",
+    "parent_slug": "minimalism",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "plants",
+    "label": "Plants",
+    "parent_slug": "lifestyle",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "houseplants",
+    "label": "Houseplants",
+    "parent_slug": "plants",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "plant_care",
+    "label": "Plant Care",
+    "parent_slug": "plants",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "urban_gardening",
+    "label": "Urban Gardening",
+    "parent_slug": "plants",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "routine",
+    "label": "Routine",
+    "parent_slug": "lifestyle",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "morning_routines",
+    "label": "Morning Routines",
+    "parent_slug": "routine",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "evening_routines",
+    "label": "Evening Routines",
+    "parent_slug": "routine",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "habit_building",
+    "label": "Habit Building",
+    "parent_slug": "routine",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pets_animals",
+    "label": "Pets Animals",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "pets",
+    "label": "Pets",
+    "parent_slug": "pets_animals",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dogs",
+    "label": "Dogs",
+    "parent_slug": "pets",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dog_training",
+    "label": "Dog Training",
+    "parent_slug": "dogs",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dog_breeds",
+    "label": "Dog Breeds",
+    "parent_slug": "dogs",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dog_health",
+    "label": "Dog Health",
+    "parent_slug": "dogs",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dog_sports",
+    "label": "Dog Sports",
+    "parent_slug": "dogs",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cats",
+    "label": "Cats",
+    "parent_slug": "pets",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cat_care",
+    "label": "Cat Care",
+    "parent_slug": "cats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cat_behavior",
+    "label": "Cat Behavior",
+    "parent_slug": "cats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cat_toys",
+    "label": "Cat Toys",
+    "parent_slug": "cats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "cat_breeds",
+    "label": "Cat Breeds",
+    "parent_slug": "cats",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "small_pets",
+    "label": "Small Pets",
+    "parent_slug": "pets",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "rabbits",
+    "label": "Rabbits",
+    "parent_slug": "small_pets",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "hamsters",
+    "label": "Hamsters",
+    "parent_slug": "small_pets",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "guinea_pigs",
+    "label": "Guinea Pigs",
+    "parent_slug": "small_pets",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "bird_care",
+    "label": "Bird Care",
+    "parent_slug": "small_pets",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "aquariums",
+    "label": "Aquariums",
+    "parent_slug": "pets",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "aquascaping",
+    "label": "Aquascaping",
+    "parent_slug": "aquariums",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "freshwater_fish",
+    "label": "Freshwater Fish",
+    "parent_slug": "aquariums",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "saltwater_tanks",
+    "label": "Saltwater Tanks",
+    "parent_slug": "aquariums",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "animals",
+    "label": "Animals",
+    "parent_slug": "pets_animals",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "wildlife",
+    "label": "Wildlife",
+    "parent_slug": "animals",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "wildlife_documentaries",
+    "label": "Wildlife Documentaries",
+    "parent_slug": "wildlife",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "birdwatching",
+    "label": "Birdwatching",
+    "parent_slug": "wildlife",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "animal_rescue",
+    "label": "Animal Rescue",
+    "parent_slug": "wildlife",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "zoo_safari_content",
+    "label": "Zoo & Safari Content",
+    "parent_slug": "wildlife",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "social_lifestyle",
+    "label": "Social Lifestyle",
+    "parent_slug": null,
+    "level": 0,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "social_life",
+    "label": "Social Life",
+    "parent_slug": "social_lifestyle",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "friendship",
+    "label": "Friendship",
+    "parent_slug": "social_life",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "meeting_new_people",
+    "label": "Meeting New People",
+    "parent_slug": "friendship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "group_activities",
+    "label": "Group Activities",
+    "parent_slug": "friendship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "community_events",
+    "label": "Community Events",
+    "parent_slug": "friendship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "networking",
+    "label": "Networking",
+    "parent_slug": "friendship",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "events",
+    "label": "Events",
+    "parent_slug": "social_life",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "events_festivals",
+    "label": "Festivals",
+    "parent_slug": "events",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "nightlife",
+    "label": "Nightlife",
+    "parent_slug": "events",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "concert_nights",
+    "label": "Concert Nights",
+    "parent_slug": "events",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "conventions",
+    "label": "Conventions",
+    "parent_slug": "events",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "meetups",
+    "label": "Meetups",
+    "parent_slug": "events",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "games",
+    "label": "Games",
+    "parent_slug": "social_life",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "board_games",
+    "label": "Board Games",
+    "parent_slug": "games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "party_games",
+    "label": "Party Games",
+    "parent_slug": "games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "trivia_nights",
+    "label": "Trivia Nights",
+    "parent_slug": "games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "escape_rooms",
+    "label": "Escape Rooms",
+    "parent_slug": "games",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "online_culture",
+    "label": "Online Culture",
+    "parent_slug": "social_lifestyle",
+    "level": 1,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "internet",
+    "label": "Internet",
+    "parent_slug": "online_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "memes",
+    "label": "Memes",
+    "parent_slug": "internet",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "reddit_culture",
+    "label": "Reddit Culture",
+    "parent_slug": "internet",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "discord_communities",
+    "label": "Discord Communities",
+    "parent_slug": "internet",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "internet_streaming_culture",
+    "label": "Streaming Culture",
+    "parent_slug": "internet",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "communication",
+    "label": "Communication",
+    "parent_slug": "online_culture",
+    "level": 2,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "social_skills",
+    "label": "Social Skills",
+    "parent_slug": "communication",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "conversation_skills",
+    "label": "Conversation Skills",
+    "parent_slug": "communication",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "dating_advice",
+    "label": "Dating Advice",
+    "parent_slug": "communication",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  },
+  {
+    "slug": "relationship_advice",
+    "label": "Relationship Advice",
+    "parent_slug": "communication",
+    "level": 3,
+    "manual_selectable": true,
+    "inferable": true
+  }
+]
