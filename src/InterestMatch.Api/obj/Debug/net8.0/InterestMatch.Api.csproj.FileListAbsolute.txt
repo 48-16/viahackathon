@@ -1,0 +1,8 @@
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.AssemblyInfo.cs
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Asus\Desktop\hack\Новая папка (2)\src\InterestMatch.Api\obj\Debug\net8.0\InterestMatch.Api.sourcelink.json
